@@ -29,6 +29,7 @@ fuji.*
 london.*
 dublin.*
 bioluminescence.*
+patagonia.*
 
 # standalone PAID plugins of premium themes: plugin.xml + .iml stay local (theme json/xml already covered by <key>.* above)
 nature/ocean-theme/resources/META-INF/plugin.xml
@@ -70,3 +71,6 @@ cities/dublin-theme/License.md
 nature/bioluminescence-theme/resources/META-INF/plugin.xml
 nature/bioluminescence-theme/bioluminescence-theme.iml
 nature/bioluminescence-theme/License.md
+nature/patagonia-theme/resources/META-INF/plugin.xml
+nature/patagonia-theme/patagonia-theme.iml
+nature/patagonia-theme/License.md
